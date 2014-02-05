@@ -1,1 +1,13 @@
-Welcome to the lowdown wiki!
+Welcome, Static Showdown contestants! This wiki has been set up as a central place to collect information and resources for use during and after the competition. The organizers will do our best to answer common questions, etc. as they come in.
+
+## Communication Channels
+
+If you need to get in touch with the organizers, here's how:
+
+* Twitter: [@staticshowdown](http://twitter.com/staticshowdown) (general tweets use hashtag **#staticshowdown**)
+* Email: [hello@staticshowdown.com](mailto:hello@staticshowdown.com)
+* IRC: [#staticshowdown on Freenode](irc://irc.freenode.net:6667/staticshowdown)
+
+## Competitor Resources
+
+* [[Judging Guidelines]]: See how competition entries will be evaluated.
