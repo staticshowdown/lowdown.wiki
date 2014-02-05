@@ -1,0 +1,1 @@
+* **GoInstant** is offering lifetime accounts to all participants, whether or not you use them during the competition. Just head to [this signup link](http://bit.ly/1g1x7Kn) to take advantage of the special offer.
