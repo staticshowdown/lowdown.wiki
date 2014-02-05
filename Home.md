@@ -10,4 +10,5 @@ If you need to get in touch with the organizers, here's how:
 
 ## Competitor Resources
 
+* [[Competition Toolbelt]]: Some of our sponsors have special offers just for competitors that can be used during (and after) the competition. Check them out!
 * [[Judging Guidelines]]: See how competition entries will be evaluated.
