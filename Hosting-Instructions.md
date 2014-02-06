@@ -9,7 +9,7 @@ Hosting for the Showdown is provided on Divshot's soon-to-launch hosting service
 
 You will be able to log in to your Divshot hosting account using your GitHub credentials.
 
-1. Install the Divshot CLI: first [install Node.js/NPM](http://nodejs.org/download/) and then `npm install -g divshot-cli`
+1. Install the Divshot CLI: first [install Node.js/NPM](http://nodejs.org/download/) and then `npm install -g divshot-cli` (If you already have NPM installed, please update to the latest version)
 2. Generate a sign-in URL: `divshot login`
 3. Visit the URL in your browser, **click GitHub** and sign in with your GitHub credentials
 4. Enter the 4-character PIN into the terminal to complete the login
