@@ -1,0 +1,25 @@
+Hosting for the Showdown is provided on Divshot's soon-to-launch hosting service. It provides you with:
+
+* Development, staging, and production [environments](http://docs.divshot.io/guides/builds) for your applications
+* Zero-configuration global CDN acceleration for the production environment with [cache control](http://docs.divshot.io/guides/performance)
+* Simple command-line interface that works great with existing tools
+* Pretty URLs with [full custom routing](http://docs.divshot.io/guides/routing) for HTML5 pushState support
+
+## Getting Started
+
+You will be able to log in to your Divshot hosting account using your GitHub credentials.
+
+1. Install the Divshot CLI: `npm install -g divshot-cli`
+2. Generate a sign-in URL: `divshot login`
+3. Visit the URL in your browser, click **GitHub** and sign in with your GitHub credentials
+4. Enter the 4-character PIN into the terminal to complete the login
+
+Once you've logged in, you will be able to create and deploy static web apps to Divshot with ease. Just check the [getting started documentation](http://docs.divshot.io/guides/getting-started) to get your feet wet.
+
+We encourage you to try out the service ahead of the competition so that you feel familiar. If you have any questions, don't hesitate to reach out to the organizers (see [[Home]] for contact details).
+
+## Official Competition App
+
+Your team will have an official competition application that will be created at or near the time of the competition start. It will have a name like `ss14-team-000`. All members of your team will be able to deploy to this application once the competition begins. You **must not deploy to this application before the competition begins**.
+
+Once the competition begins, we encourage you to start deploying as soon as possible. Note that after the competition ends **you must not deploy to production until judging is complete**. You can feel free to deploy to development or staging, but the judges will be evaluating the production environment.
