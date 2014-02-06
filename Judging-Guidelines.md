@@ -7,6 +7,10 @@ Each entry will be evaluated based on the following criteria:
 
 Note that these are simply criteria judges are asked to keep in mind. Scoring is based only on an overall composite ranking.
 
+### Browser Compatibility
+
+We would rather see our competitors focus on building something awesome than testing their application across all browsers in the short window they are given. As long as an entry works on at least Chrome or Firefox (as these are free and available across multiple platforms) it will be considered "complete" in terms of browser compatibility.
+
 ## The Judging Process
 
 Judging for the competition will take place in two rounds.
