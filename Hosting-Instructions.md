@@ -22,4 +22,4 @@ We encourage you to try out the service ahead of the competition so that you fee
 
 Your team will have an official competition application that will be created at or near the time of the competition start. It will have a name like `ss14-team-000`. All members of your team will be able to deploy to this application once the competition begins. You **must not deploy to this application before the competition begins**.
 
-Once the competition begins, we encourage you to start deploying as soon as possible. Note that after the competition ends **you must not deploy to production until judging is complete**. You can feel free to deploy to development or staging, but the judges will be evaluating the production environment.
+Once the competition begins, we encourage you to start deploying as soon as possible. Note that **after the competition ends you must not push new code to the production environment until judging is complete**. You can feel free to deploy to development or staging, but the judges will be evaluating the production environment.
