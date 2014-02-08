@@ -11,5 +11,6 @@ If you need to get in touch with the organizers, here's how:
 ## Competitor Resources
 
 * [[Hosting Instructions]]: Details about how to get Divshot hosting up and running for the competition
+* [[Continuous Integration/Deployment]]: Our friends at Travis CI have hooked us up with CI and CD for all competitors!
 * [[Competition Toolbelt]]: Some of our sponsors have special offers just for competitors that can be used during (and after) the competition. Check them out!
 * [[Judging Guidelines]]: See how competition entries will be evaluated.
