@@ -5,5 +5,5 @@
 ### Other recommended sponsor services.
 * [Firebase](http://firebase.com)
 * [Cloudant](http://cloudant.com)
-* [Dropbox](http://dropbox.com)
+* [Dropbox](https://www.dropbox.com/developers)
 * [Hull.io](http://hull.io)
