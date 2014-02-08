@@ -1,0 +1,7 @@
+### Can I rename my repository or hosted application?
+
+No. In order to keep things simple for judging, you must leave the `ss14-team-000` names as-is. **Anything not deployed to the official repo and official hosted app will not be evaluated by judges.**
+
+### Where do I put my `divshot.json`?
+
+In your project's root directory. If you want to publish a build directory e.g. `dist` or `public`, just add `"root":"./dirname"` to your `divshot.json` file. Remember that you can run `divshot init` in your root directory to get started. Make sure you put your repository name as the name of the app.
