@@ -1,3 +1,5 @@
+# MAKE SURE YOU DO EVERYTHING ON THE [SUBMISSION CHECKLIST](http://www.staticshowdown.com/app/info/checklist) BEFORE TIME RUNS OUT!
+
 Welcome, Static Showdown contestants! This wiki has been set up as a central place to collect information and resources for use during and after the competition. The organizers will do our best to answer common questions, etc. as they come in.
 
 ## Communication Channels
