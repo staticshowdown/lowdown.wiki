@@ -5,3 +5,6 @@
 ### Other recommended sponsor services.
 * [Dropbox](https://www.dropbox.com/developers)
 * [Sprint.ly](https://sprint.ly/?utm_source=static)
+
+### Build a Web Component
+We have a special add-on prize for the best use of Web Components. We've partnered with [Polymer](https://www.polymer-project.org/) to do so. Check out their site and use them during the hackathon!
