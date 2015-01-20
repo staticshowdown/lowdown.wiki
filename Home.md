@@ -8,8 +8,11 @@ If you need to get in touch with the organizers, here's how:
 
 * Twitter: [@staticshowdown](http://twitter.com/staticshowdown) (general tweets use hashtag **#staticshowdown**)
 * Email: [hello@staticshowdown.com](mailto:hello@staticshowdown.com)
-* IRC: [#staticshowdown on Freenode](irc://irc.freenode.net:6667/staticshowdown)
+<!-- * IRC: [#staticshowdown on Freenode](irc://irc.freenode.net:6667/staticshowdown)-->
 
+### Hackathon Chat
+
+We will be using [Gitter](http://gitter.im). Sign in to Gitter using the GitHub Account you specified when signing up for Static Showdown. A room will automatically be created for the 'staticshowdown' Org.
 ## Competitor Resources
 
 * [[Hosting Instructions]]: Details about how to get Divshot hosting up and running for the competition
