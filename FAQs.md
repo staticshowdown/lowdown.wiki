@@ -1,6 +1,6 @@
 ### Can I rename my repository or hosted application?
 
-No. In order to keep things simple for judging, you must leave the `ss14-team-000` names as-is. **Anything not deployed to the official repo and official hosted app will not be evaluated by judges.**
+No. In order to keep things simple for judging, you must leave the `ss15-team-000` names as-is. **Anything not deployed to the official repo and official hosted app will not be evaluated by judges.**
 
 ### Where do I put my `divshot.json`?
 
