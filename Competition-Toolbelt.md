@@ -4,4 +4,4 @@
 
 ### Other recommended sponsor services.
 * [Dropbox](https://www.dropbox.com/developers)
-* [Sprint.ly](https://sprint.ly/?utm_source=static
+* [Sprint.ly](https://sprint.ly/?utm_source=static)
