@@ -1,9 +1,7 @@
-* **[GoInstant](http://bit.ly/1g1x7Kn)** is offering lifetime accounts to all participants, whether or not you use them during the competition. Just head to [this signup link](http://bit.ly/1g1x7Kn) to take advantage of the special offer.
-* **[UserApp](http://goo.gl/Ai3KiF)** is offering 3 months free of their premium accounts, head over to [their signup page](http://goo.gl/Ai3KiF) to redeem the offer.
-* **[Swiftype](http://swiftype.com)** is offering a free month of their 'hobbyist' plan to every participant. [Create an account](https://swiftype.com/users) and visit [the redemption link](ttps://swiftype.com/settings/plan?coupon=staticshowdown) after signing up.
+* **[Firebase](http://firebase.com)** is offering prizes for winners - we recommend them for a Back-end-as-a-service for Static Showdown.
+* **[Transloadit](http://transloadit.com)** is a file uploading and processing service - they're offering unlimited use to their service during the hackathon. Use the API Key: `APIKEYHERE`
+* **[Codeship](http://codeship.com)** is our provider for continuous integration service. Use their free plan and they will upgrade if necessary.
 
 ### Other recommended sponsor services.
-* [Firebase](http://firebase.com)
-* [Cloudant](http://cloudant.com)
 * [Dropbox](https://www.dropbox.com/developers)
-* [Hull.io](http://hull.io)
+* [Sprint.ly](https://sprint.ly/?utm_source=static
