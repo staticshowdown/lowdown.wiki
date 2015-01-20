@@ -11,15 +11,15 @@ You will be able to log in to your Divshot hosting account using your GitHub cre
 
 1. Install the Divshot CLI: first [install Node.js/NPM](http://nodejs.org/download/) and then `npm install -g divshot-cli` (If you already have NPM installed, please update to the latest version)
 2. Generate a sign-in URL: `divshot login`
-3. Visit the URL in your browser, **click GitHub** and sign in with your GitHub credentials
-4. Enter the 4-character PIN into the terminal to complete the login
+3. Your browser will automatically open and complete login in the terminal.
+4. If you have issues with the login process: [Email Us](mailto:hello@staticshowdown.com)
 
-Once you've logged in, you will be able to create and deploy static web apps to Divshot with ease. Just check the [getting started documentation](http://docs.divshot.io/guides/getting-started) to get your feet wet.
+Once you've logged in, you will be able to create and deploy static web apps to Divshot with ease. Just check the [getting started documentation](http://docs.divshot.com/guides/getting-started) to get your feet wet.
 
 We encourage you to try out the service ahead of the competition so that you feel familiar. If you have any questions, don't hesitate to reach out to the organizers (see [[Home]] for contact details).
 
 ## Official Competition App
 
-Your team will have an official competition application that will be created at or near the time of the competition start. It will have a name like `ss14-team-000`. All members of your team will be able to deploy to this application once the competition begins. You **must not deploy to this application before the competition begins**.
+Your team will have an official competition application that will be created at or near the time of the competition start. It will have a name like `ss15-team-000`. All members of your team will be able to deploy to this application once the competition begins. You **must not deploy to this application before the competition begins**.
 
 Once the competition begins, we encourage you to start deploying as soon as possible. Note that **after the competition ends you must not push new code to the production environment until judging is complete**. You can feel free to deploy to development or staging, but the judges will be evaluating the production environment.
