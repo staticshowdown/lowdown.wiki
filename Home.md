@@ -8,7 +8,6 @@ If you need to get in touch with the organizers, here's how:
 
 * Twitter: [@staticshowdown](http://twitter.com/staticshowdown) (general tweets use hashtag **#staticshowdown**)
 * Email: [hello@staticshowdown.com](mailto:hello@staticshowdown.com)
-<!-- * IRC: [#staticshowdown on Freenode](irc://irc.freenode.net:6667/staticshowdown)-->
 
 ### Hackathon Chat
 
