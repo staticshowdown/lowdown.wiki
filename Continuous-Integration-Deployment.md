@@ -1,2 +1,3 @@
-1. Ping an op on the IRC channel with your team number
-2. [Read this](http://docs.divshot.io/integrations/travis)
+1. [Sign Up for Codeship](https://codeship.com/users/sign_up)
+2. [Read this](http://docs.divshot.com/integrations/codeship)
+3. [And this](https://codeship.com/documentation/continuous-deployment/deployment-to-divshot/)
