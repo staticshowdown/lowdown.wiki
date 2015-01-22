@@ -13,6 +13,8 @@ If you need to get in touch with the organizers, here's how:
 
 ### Hackathon Chat
 
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/staticshowdown/backchannel?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+
 We will be using [Gitter](http://gitter.im). Sign in to Gitter using the GitHub Account you specified when signing up for Static Showdown. A room will automatically be created for the 'staticshowdown' Org.
 ## Competitor Resources
 
