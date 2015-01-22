@@ -4,6 +4,9 @@
 
 Welcome, Static Showdown contestants! This wiki has been set up as a central place to collect information and resources for use during and after the competition. The organizers will do our best to answer common questions, etc. as they come in.
 
+**Make sure you are running the latest version of divshot-cli: v1.6**
+If you are not: `npm update -g divshot-cli`
+
 ## Communication Channels
 
 If you need to get in touch with the organizers, here's how:
