@@ -13,7 +13,7 @@ If you need to get in touch with the organizers, here's how:
 
 ### Hackathon Chat &nbsp; [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/staticshowdown/backchannel?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
-We will be using [Gitter](http://gitter.im). Sign in to Gitter using the GitHub Account you specified when signing up for Static Showdown. A room will automatically be created for the 'staticshowdown' Org.
+We will be using [Gitter](http://gitter.im). Sign in to Gitter using the GitHub Account you specified when signing up for Static Showdown. Join [staticshowdown/backchannel](https://gitter.im/staticshowdown/backchannel) after signing up with Gitter.
 ## Competitor Resources
 
 * [[Hosting Instructions]]: Details about how to get Divshot hosting up and running for the competition
