@@ -1,5 +1,5 @@
 * **[Firebase](http://firebase.com)** is offering prizes for winners - we recommend them for a Back-end-as-a-service for Static Showdown.
-* **[Transloadit](http://transloadit.com)** is a file uploading and processing service.
+* **[Transloadit](http://transloadit.com)** is a file uploading and processing service. Email [hello@transloadit.com](mailto:hello@transloadit.com) with your account name and they'll grant a free upgrade.
 * **[Codeship](http://codeship.com)** is our provider for continuous integration service. Use their free plan and they will upgrade if necessary. If you exceed the free plan, ping @codeship or @kurtfresh on twitter.
 
 ### Other recommended sponsor services.
