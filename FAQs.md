@@ -9,3 +9,7 @@ In your project's root directory. If you want to publish a build directory e.g. 
 ### Can I use purchased design assets such as themes, icon sets, fonts, or stock photography?
 
 Yes, as long as it's publicly available for anyone to purchase. Teams cannot commission or pay for assets created specifically for their own application.
+
+### Can I use Parse?
+
+Yes, but only in its default form. Cloud Code is not allowed.
