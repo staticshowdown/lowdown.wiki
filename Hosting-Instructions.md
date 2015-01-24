@@ -7,6 +7,8 @@ Hosting for the Showdown is provided on Divshot's soon-to-launch hosting service
 
 !!! **You will not find your app in Divshot Dashboard, only when using divshot-cli: `divshot apps`** !!!
 
+[Beginners tutorial by @leoj3n](https://gist.github.com/leoj3n/1032940c7fcc78c0e290)
+
 ## Getting Started
 
 You will be able to log in to your Divshot hosting account using your GitHub credentials.
