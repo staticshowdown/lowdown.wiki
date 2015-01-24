@@ -26,6 +26,9 @@ Go to [https://github.com/staticshowdown](https://github.com/staticshowdown) to 
 2. `npm uninstall -g divshot-cli`
 3. `npm install -g divshot-cli`
 
+**`Finalizing build ... Error: [object Object]`?**
+
+This is a new issue - one of the files you are trying to deploy has square brackets `[ ]` or other special symbols. Until we fix this - please try to keep your file names using standard abc123 characters.
 
 ## Communication Channels
 
