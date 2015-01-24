@@ -14,7 +14,7 @@ You will be able to log in to your Divshot hosting account using your GitHub cre
 3. Your browser will automatically open and complete login in the terminal.
 4. CD to your local app folder
 5. `divshot init`: For app name - use `ss15-TEAMNAME`, when asked if you want to create the app, choose **N**.
-6. If you have issues with the login process: [Email Us](mailto:hello@staticshowdown.com)
+6. If you have issues with the login process: [Chat on Gitter](https://gitter.im/staticshowdown/backchannel)
 
 Once you've logged in, you will be able to create and deploy static web apps to Divshot with ease. Just check the [getting started documentation](http://docs.divshot.com/guides/getting-started) to get your feet wet.
 
