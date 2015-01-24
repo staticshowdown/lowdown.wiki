@@ -27,7 +27,7 @@ Beginning Thursday, February 13, judges will be given the full list of finalist 
 
 ## Crowd Favorite
 
-Warning: The following "Crowd Favorite" information be invalid for the 2015 hackathon (TBD, /cc @mbleigh).
+Warning: The following "Crowd Favorite" information be incomplete for the 2015 hackathon. There is probably no prizes, only bragging rights. (TBD, /cc @mbleigh)
 
 The crowd favorite will be determined by whichever entry has the most tweets featuring the URL of the entry’s app. Note that any auto-tweeting will result in immediate disqualification from the competition. Contestants may provide instructions and a button that opens a pre-filled tweet, but must not send the tweet automatically.
 
