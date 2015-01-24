@@ -54,7 +54,7 @@ To utilize this, use a build tool with a watch process such as Grunt.
 
 In one Terminal Tab:
 
-`Grunt watch`
+`grunt watch`
 
 In another Terminal Tab:
 
