@@ -12,6 +12,17 @@ If you are not: `npm update -g divshot-cli`
 
 Go to [https://github.com/staticshowdown](https://github.com/staticshowdown) to accept your invite before you do anything else. If there is no invite there - [Chat on Gitter](https://gitter.im/staticshowdown/backchannel)
 
+**Validation Error on `divshot init`?**
+
+[[Hosting Instructions]]
+
+**`UNTRUSTED CERT`, `ENOENT`?**
+
+1. Update to latest Node/NPM (v 0.10.35)
+2. `npm uninstall -g divshot-cli`
+3. `npm install -g divshot-cli`
+
+
 ## Communication Channels
 
 If you need to get in touch with the organizers, here's how:
