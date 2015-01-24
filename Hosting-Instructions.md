@@ -5,6 +5,8 @@ Hosting for the Showdown is provided on Divshot's soon-to-launch hosting service
 * Simple command-line interface that works great with existing tools
 * Pretty URLs with [full custom routing](http://docs.divshot.io/guides/routing) for HTML5 pushState support
 
+!!! **You will not find your app in Divshot Dashboard, only when using divshot-cli: `divshot apps`** !!!
+
 ## Getting Started
 
 You will be able to log in to your Divshot hosting account using your GitHub credentials.
