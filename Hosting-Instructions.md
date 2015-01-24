@@ -40,8 +40,11 @@ Example:
 **URLs**
 
 Development: `development.ss15-TEAMNAME.divshot.io`
+
 Staging: `staging.ss15-TEAMNAME.divshot.io`
+
 Production: `ss15-TEAMNAME.divshot.io`
+
 
 ## Official Competition App
 
