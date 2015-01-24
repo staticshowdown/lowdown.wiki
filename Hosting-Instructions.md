@@ -24,6 +24,25 @@ Once you've logged in, you will be able to create and deploy static web apps to 
 
 We encourage you to try out the service ahead of the competition so that you feel familiar. If you have any questions, don't hesitate to reach out to the organizers (see [[Home]] for contact details).
 
+## Deploying
+
+Deploying is easy with Divshot
+
+1. `YOUR BUILD PROCESS HERE` (Grunt/Gulp/Jekyll/Brunch/Etc)
+2. `divshot push` (for Development)
+3. `divshot push staging/production` (For Staging OR Production)
+4. `divshot promote environment1 environment2` (e.g. from staging to production)
+
+Example:
+
+`jekyll build && divshot push staging`
+
+**URLs**
+
+Development: `development.ss15-TEAMNAME.divshot.io`
+Staging: `staging.ss15-TEAMNAME.divshot.io`
+Production: `ss15-TEAMNAME.divshot.io`
+
 ## Official Competition App
 
 Your team will have an official competition application that will be created at or near the time of the competition start. It will have a name like `ss15-teamname`. All members of your team will be able to deploy to this application once the competition begins. You **must not deploy to this application before the competition begins**.
