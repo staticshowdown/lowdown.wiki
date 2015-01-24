@@ -18,7 +18,8 @@ You will be able to log in to your Divshot hosting account using your GitHub cre
 3. Your browser will automatically open and complete login in the terminal.
 4. CD to your local app folder
 5. `divshot init`: For app name - use `ss15-TEAMNAME`, when asked if you want to create the app, choose **N**.
-6. If you have issues with the login process: [Chat on Gitter](https://gitter.im/staticshowdown/backchannel)
+6. During `divshot init` It will ask for your app directory: This is the output of your build process should you have one (app/dist/public/_site). If you are not using a build process or your site is `root`, leave this blank.
+7. If you have issues with the login process: [Chat on Gitter](https://gitter.im/staticshowdown/backchannel)
 
 Once you've logged in, you will be able to create and deploy static web apps to Divshot with ease. Just check the [getting started documentation](http://docs.divshot.com/guides/getting-started) to get your feet wet.
 
@@ -45,6 +46,21 @@ Staging: `staging.ss15-TEAMNAME.divshot.io`
 
 Production: `ss15-TEAMNAME.divshot.io`
 
+## Localhost Server
+
+Divshot offers a localhost server that defaults to Port 3474.
+
+To utilize this, use a build tool with a watch process such as Grunt.
+
+In one Terminal Tab:
+
+`Grunt watch`
+
+In another Terminal Tab:
+
+`divshot server`
+
+Your site will be available at `localhost:3474`
 
 ## Official Competition App
 
