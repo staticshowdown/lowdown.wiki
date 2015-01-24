@@ -31,4 +31,4 @@ Beginning Thursday, February 13, judges will be given the full list of finalist 
 
 ## Top Solo
 
-The top solo app prize will be determined by the best scoring entry with only one team member. If this entry is already eligible for a placement prize (1st-5th place), the winner will be able to choose between the solo prize package and the placed prize package.
+The top solo app prize will be determined by the best scoring entry with only one team member. If this entry is already eligible for a placement prize (1st-3rd place), the winner will be able to choose between the solo prize package and the placed prize package.
