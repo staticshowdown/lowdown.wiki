@@ -17,13 +17,13 @@ Judging for the competition will take place in two rounds.
 
 ### Round One
 
-Beginning Tuesday, January 24, each judge will be randomly assigned a group of entries. Each entry will be evaluated by at least two judges. Judges will be asked to rank their assigned entries from most to least favorite.
+Beginning Tuesday, January 27, each judge will be randomly assigned a group of entries. Each entry will be evaluated by at least two judges. Judges will be asked to rank their assigned entries from most to least favorite.
 
-Once rankings have been submitted (by Wednesday, January 25), scores will be calculated by a sum of rank placements (e.g. ranked 1st is 1 point, ranked 5th is 5 points) with lower scores being better. A top selection of entries from round one will be named finalists and will move on to round 2.
+Once rankings have been submitted (by Wednesday, January 28), scores will be calculated by a sum of rank placements (e.g. ranked 1st is 1 point, ranked 5th is 5 points) with lower scores being better. A top selection of entries from round one will be named finalists and will move on to round 2.
 
 ### Round Two
 
-Beginning Thursday, January 26, judges will be given the full list of finalist entries and asked to rank them just as they did in round one. Every judge will evaluate every finalist application. Once all judges have submitted their rankings for the finalist group, winners will be calculated.
+Beginning Thursday, January 29, judges will be given the full list of finalist entries and asked to rank them just as they did in round one. Every judge will evaluate every finalist application. Once all judges have submitted their rankings for the finalist group, winners will be calculated.
 
 ## Crowd Favorite
 
