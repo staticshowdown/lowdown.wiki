@@ -8,6 +8,10 @@ Welcome, Static Showdown contestants! This wiki has been set up as a central pla
 
 If you are not: `npm update -g divshot-cli`
 
+**If your repo is 404'ing**
+
+Go to [https://github.com/staticshowdown](https://github.com/staticshowdown) to accept your invite before you do anything else. If there is no invite there - [Chat on Gitter](https://gitter.im/staticshowdown/backchannel)
+
 ## Communication Channels
 
 If you need to get in touch with the organizers, here's how:
