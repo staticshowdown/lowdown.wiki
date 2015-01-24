@@ -1,4 +1,4 @@
-Hosting for the Showdown is provided on Divshot's soon-to-launch hosting service. It provides you with:
+Hosting for the Showdown is provided on Divshot's front-end app platform. It provides you with:
 
 * Development, staging, and production [environments](http://docs.divshot.io/guides/builds) for your applications
 * Zero-configuration global CDN acceleration for the production environment with [cache control](http://docs.divshot.io/guides/performance)
