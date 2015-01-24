@@ -12,7 +12,9 @@ You will be able to log in to your Divshot hosting account using your GitHub cre
 1. Install the Divshot CLI: first [install Node.js/NPM](http://nodejs.org/download/) and then `npm install -g divshot-cli` (If you already have NPM installed, please update to the latest version)
 2. Generate a sign-in URL: `divshot login`
 3. Your browser will automatically open and complete login in the terminal.
-4. If you have issues with the login process: [Email Us](mailto:hello@staticshowdown.com)
+4. CD to your local app folder
+5. `divshot init`: For app name - use 'ss15-TEAMNAME', when asked if you want to create the app, choose **N**.
+6. If you have issues with the login process: [Email Us](mailto:hello@staticshowdown.com)
 
 Once you've logged in, you will be able to create and deploy static web apps to Divshot with ease. Just check the [getting started documentation](http://docs.divshot.com/guides/getting-started) to get your feet wet.
 
