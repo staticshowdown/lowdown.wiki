@@ -12,6 +12,10 @@ If you are not: `npm update -g divshot-cli`
 
 Go to [https://github.com/staticshowdown](https://github.com/staticshowdown) to accept your invite before you do anything else. If there is no invite there - [Chat on Gitter](https://gitter.im/staticshowdown/backchannel)
 
+**Don't see your app in Dashboard?**
+
+[[Hosting Instructions]]
+
 **Validation Error on `divshot init`?**
 
 [[Hosting Instructions]]
