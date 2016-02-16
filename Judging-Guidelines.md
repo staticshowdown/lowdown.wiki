@@ -17,18 +17,23 @@ Judging for the competition will take place in two rounds.
 
 ### Round One
 
-Beginning Tuesday, January 27, each judge will be randomly assigned a group of entries. Each entry will be evaluated by at least two judges. Judges will be asked to rank their assigned entries from most to least favorite.
+Beginning Tuesday, February 23, each judge will be randomly assigned a group of entries. Each entry will be evaluated by at least two judges. Judges will be asked to rank their assigned entries from most to least favorite.
 
 Once rankings have been submitted (by Wednesday, January 28), scores will be calculated by a sum of rank placements (e.g. ranked 1st is 1 point, ranked 5th is 5 points) with lower scores being better. A top selection of entries from round one will be named finalists and will move on to round 2.
 
 ### Round Two
 
-Beginning Thursday, January 29, judges will be given the full list of finalist entries and asked to rank them just as they did in round one. Every judge will evaluate every finalist application. Once all judges have submitted their rankings for the finalist group, winners will be calculated.
+Beginning Thursday, February 25, judges will be given the full list of finalist entries and asked to rank them just as they did in round one. Every judge will evaluate every finalist application. Once all judges have submitted their rankings for the finalist group, winners will be calculated.
 
-## Crowd Favorite
+## Best Solo App
 
-**Crowd Favorite has been discontinued this year.** We'll still have public feedback for entries but a tweet button is no longer required in your app.
+The best solo app prize will be determined by the best scoring entry with only one team member. If this entry is already eligible for a placement prize (1st-3rd place), the winner will be able to choose between the solo prize package and the placed prize package, but will not receive both.
 
-## Top Solo
+## Best Progressive Web App
 
-The top solo app prize will be determined by the best scoring entry with only one team member. If this entry is already eligible for a placement prize (1st-3rd place), the winner will be able to choose between the solo prize package and the placed prize package.
+This year we'd love to see some awesome [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps) in the competition. At a minimum to be eligible for this award, your app must:
+
+1. Meet the [installable web app banner criteria](https://developers.google.com/web/updates/2015/03/increasing-engagement-with-app-install-banners-in-chrome-for-android)
+2. Provide at least a subset of app functionality while completely offline on a mobile device
+
+Beyond that, judges will be taking a look at the [Progressive Web App attributes](https://developers.google.com/web/progressive-web-apps?hl=en#learnmore) as well as overall app quality to determine the winner. As with Best Solo App, if the winning team is eligible for multiple prize packages they must choose one.
