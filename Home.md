@@ -4,7 +4,7 @@
 
 Welcome, Static Showdown contestants! This wiki has been set up as a central place to collect information and resources for use during and after the competition. The organizers will do our best to answer common questions, etc. as they come in.
 
-**Make sure you are running the latest version of divshot-cli: v1.6**
+<!-- **Make sure you are running the latest version of divshot-cli: v1.6**
 
 If you are not: `npm update -g divshot-cli`
 
@@ -46,4 +46,4 @@ We will be using [Gitter](http://gitter.im). Sign in to Gitter using the GitHub 
 * [[Continuous Integration/Deployment]]: Our friends at Codeship have hooked us up with CI and CD for all competitors!
 * [[Competition Toolbelt]]: Some of our sponsors have special offers just for competitors that can be used during (and after) the competition. Check them out!
 * [[FAQs]]: Frequently asked questions about various things.
-* [[Judging Guidelines]]: See how competition entries will be evaluated.
+* [[Judging Guidelines]]: See how competition entries will be evaluated. -->
