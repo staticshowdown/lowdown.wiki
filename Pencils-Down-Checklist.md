@@ -13,7 +13,7 @@ The competition ends precisely at midnight on January 26. You need to do two thi
   git tag ss16-entry
   git push --tags
   ```
-- [ ] Verify the Travis CI deployment of your final submission has completed successfully.
+- [ ] Deploy your app to Firebase **directly from this commit**. If you're using Travis, make sure your `master` is reset to the same commit as `ss16-entry`.
 
 ## Before 2015-02-22 23:59:59 UTC
 
