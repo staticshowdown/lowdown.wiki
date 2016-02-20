@@ -2,7 +2,7 @@
 
 ### The Basics
 
-1. Install the Firebase CLI: `npm install -g firebase-cli`
+1. Install the Firebase CLI: `npm install -g firebase-tools`
 2. Login to the Firebase CLI: `firebase login`
 3. Ensure you can see `ss16-<your-team>` when you run `firebase list`
 4. Install the Travis CI CLI: `gem install travis`
