@@ -22,7 +22,7 @@ Once you've created the directory, enter it and run `firebase init`. Pick your S
 We **strongly encourage** you use Travis CI to automatically deploy your app on commits. This ensures you won't run into last-minute deploy issues. Create a `.travis.yml` and add this to it:
 
 ```yaml
-language: node
+language: node_js
 sudo: false
 script: npm run build
 cache:
