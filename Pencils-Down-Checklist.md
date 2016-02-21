@@ -15,7 +15,7 @@ The competition ends precisely at midnight on January 26. You need to do two thi
   ```
 - [ ] Deploy your app to Firebase **directly from this commit**. If you're using Travis, make sure your `master` is reset to the same commit as `ss16-entry`.
 
-## Before 2015-02-22 23:59:59 UTC
+## Before 2016-02-22 23:59:59 UTC
 
 Congratulations, you've got your code deployed! Remember, **you must not deploy any new code at this point**. If you do, you will be immediately disqualified. To make sure that doesn't happen, we encourage you to refrain from pushing any new commits to GitHub and absolutely refrain from deploying to your Firebase project.
 
