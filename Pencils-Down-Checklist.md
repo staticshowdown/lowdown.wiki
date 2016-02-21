@@ -4,7 +4,7 @@ Each and every team is responsible for taking care of the items on this checklis
 
 ## Before 2016-02-21 23:59:59 UTC
 
-The competition ends precisely at midnight on February 21. You need to do two things with your code to make sure it's a valid submission:
+The competition ends precisely at midnight on February 22. You need to do two things with your code to make sure it's a valid submission:
 
 - [ ] Create a tag called `ss16-entry` with your final commit and push it to your GitHub repo.
   This can be done with the following commands:
