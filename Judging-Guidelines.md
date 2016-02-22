@@ -19,7 +19,7 @@ Judging for the competition will take place in two rounds.
 
 Beginning Tuesday, February 23, each judge will be randomly assigned a group of entries. Each entry will be evaluated by at least two judges. Judges will be asked to rank their assigned entries from most to least favorite.
 
-Once rankings have been submitted (by Wednesday, January 28), scores will be calculated by a sum of rank placements (e.g. ranked 1st is 1 point, ranked 5th is 5 points) with lower scores being better. A top selection of entries from round one will be named finalists and will move on to round 2.
+Once rankings have been submitted (by Wednesday, February 24), scores will be calculated by a sum of rank placements (e.g. ranked 1st is 1 point, ranked 5th is 5 points) with lower scores being better. A top selection of entries from round one will be named finalists and will move on to round 2.
 
 ### Round Two
 
